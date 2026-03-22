@@ -2,6 +2,9 @@
 de asignación para realizar operaciones como 
 incrementar o decrementar el valor de una variable."""
 
+import os
+os.system("cls")
+
 # Solicitamos el número al usuario
 Valor = float(input("Ingrese un número: "))
 

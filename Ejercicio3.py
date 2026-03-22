@@ -3,6 +3,9 @@ aritméticas simples, como suma, resta,
 multiplicación y división, utilizando 
 números enteros y flotantes."""
 
+import os
+os.system("cls")
+
 # Pedimos los números
 Num1 = float(input("Ingrese el primer número: "))
 Num2 = float(input("Ingrese el segundo número: "))

@@ -2,6 +2,9 @@
 un número ingresado por el usuario es positivo,
 negativo o cero, y también si es un número par o impar."""
 
+import os
+os.system("cls")
+
 # solicitamos que se ingrese un número
 n = int(input("Ingrese un número: "))
 

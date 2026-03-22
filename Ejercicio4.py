@@ -2,6 +2,9 @@
 texto (strings) como entrada del usuario y las
 concatene, luego imprime el resultado."""
 
+import os
+os.system("cls")
+
 # Pedimos que la persona ingrese los textos
 Texto1= input("Ingrese el primer texto: ")
 Texto2= input("Ingrese el segundo texto: ")

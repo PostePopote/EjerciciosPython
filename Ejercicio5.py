@@ -2,6 +2,9 @@
 y muestre si son iguales o no utilizando operadores
 de comparación (por ejemplo, ==, !=)"""
 
+import os
+os.system("cls")
+
 # Pedimos que el usuario ingrese los números
 Num1 = float(input("Ingrese el primer número: "))
 Num2 = float(input("Ingrese el segundo número: "))

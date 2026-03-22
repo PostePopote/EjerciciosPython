@@ -9,6 +9,9 @@ cálculos basados en la edad, y luego mostrará la información en pantalla
 # Comprobar si la edad es mayor de 18 años
 # Comprobar si la edad es un múltiplo de 5)."""
 
+import os
+os.system("cls")
+
 # Solicitamos al usuario sus datos
 Nombre = input("Ingrese su nombre:")
 Edad = int(input("Ingrese su edad:"))
