@@ -8,10 +8,11 @@ os.system("cls")
 # Creo una variable que sera el diccionario vacio
 tareas = []
 
+# Pedimos que ingrese su nombre
+usuario = input("Ingrese su nombre de usuario: ")
+
 # El while estara constantemente activo hasta que se rompa
 while True:
-    # Pedimos que ingresu su nombre
-    usuario = input("Ingrese su nombre de usuario: ")
     # Damos la bienvenida
     menu = input(f"Bienvenido {usuario}, seleccione que haremos. \n1)Agregar Tarea \n2)Ver Tareas \n3)Finalizar tarea \nFin)Cerrar Sesion \nSeleccion:")
 
